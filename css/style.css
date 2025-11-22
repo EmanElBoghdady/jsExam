@@ -1,39 +1,52 @@
-:root{
-    --bg-body : #0D0D0D;
+:root {
+    --bg-body: #0D0D0D;
 }
-body{
+
+body {
     background-color: var(--bg-body);
 }
 
+.loading-page {
+    display: flex;
+    z-index: 9999999;
+}
 
-nav{
+nav {
     transform: translateX(-15.625rem);
     transition: all 0.4s;
     z-index: 99999;
 }
-#toggle-nav{
+
+#toggle-nav {
     cursor: pointer;
 }
-.nav-side{
+
+.nav-side {
     width: 4.375rem;
     background-color: white;
 }
-.nav-links-side{
+
+.nav-links-side {
     width: 15.625rem;
     background-color: var(--bg-body);
 }
-.nav-toggle{
+
+.nav-toggle {
     transform: translateX(0);
 }
-#toggle-nav i{
+
+#toggle-nav i {
     font-size: 2rem;
 }
+
 nav li {
     cursor: pointer;
 }
+
 nav i {
     cursor: pointer;
 }
+
 .nav-links-side li {
     transform: translateY(100px);
     opacity: 0;
@@ -70,50 +83,47 @@ nav i {
     transition-delay: 0.5s;
 }
 
-.meal{
+.meal {
     cursor: pointer;
 }
-.meal-layer{
+
+.meal-layer {
     inset: 0;
     background-color: #f9f6f6ca;
     transition: all 0.5s;
     transform: translateY(100%);
 }
-.meal:hover .meal-layer{
+
+.meal:hover .meal-layer {
     transform: translateY(0);
 }
 
-.country{
+.ingredients p,
+#categories p {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.country {
     cursor: pointer;
 }
-.country i{
+
+.country i {
     font-size: 4rem;
 }
 
-.contact .container{
-   width: 60%;
+.contact .container {
+    width: 60%;
 }
 
 
-.recipes{
+.recipes {
     color: #fff;
-}
-
-
-.ingredients p,
-#categories p{
-    display: -webkit-box;
-    -webkit-line-clamp: 3;  
-    -webkit-box-orient: vertical;
-    overflow: hidden;
 }
 
 .form-control::placeholder {
     color: #6c757d;
 }
 
-
-.loading-page{
-    z-index: 9999999;
-    display: flex;
-}
